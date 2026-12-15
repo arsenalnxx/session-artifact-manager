@@ -1,0 +1,5 @@
+interface:
+  display_name: "Session Artifact Manager"
+  short_description: "Manage 4-level session artifacts, non-destructive archives (存档/), and cross-model handoff logs (会话记录.md)"
+policy:
+  allow_implicit_invocation: true
